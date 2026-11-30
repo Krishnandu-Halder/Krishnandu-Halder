@@ -1,22 +1,22 @@
 {
   "username": "Krishnandu-Halder",
-  "generated_at": "2026-11-29T15:32:01Z",
+  "generated_at": "2026-11-30T19:10:35Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
-  "total_contributions": 104,
-  "active_days": 75,
+  "total_contributions": 105,
+  "active_days": 76,
   "avg_per_active_day": 1.4,
   "current_streak": {
-    "length": 59,
+    "length": 60,
     "start": "2026-10-01",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "longest_streak": {
-    "length": 59,
+    "length": 60,
     "start": "2026-10-01",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "best_day": {
     "date": "2026-10-01",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-11",
-      "total": 28
+      "total": 29
     }
   ],
   "days": [
@@ -1535,6 +1535,10 @@
     },
     {
       "date": "2026-11-29",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
       "count": 0
     }
   ]
